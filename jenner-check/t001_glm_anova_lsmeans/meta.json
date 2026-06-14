@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_glm_anova_lsmeans",
+  "source_file": "47.sas",
+  "source_blob_sha": "6f1d50360017bcb20858a43bc93247d37a8d14cc",
+  "source_commit": "798dbd8abf4eb674a5f4a49c0ac283882dadc7ae",
+  "tier": "real_data",
+  "notes": "Two-factor GLM ANOVA on ER from the %analyze macro (model &var = Size Feed Size*Feed / ss3 solution; with Tukey LSMeans on Size and Size*Feed). The xldata XLSX libname is replaced by a 12-row sample with the same Size/Feed/Run/Rep + response columns; the PROC GLM, MODEL and LSMEANS statements are verbatim from 47.sas."
+}

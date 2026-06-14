@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_sgplot_vline_means",
+  "source_file": "47.sas",
+  "source_blob_sha": "6f1d50360017bcb20858a43bc93247d37a8d14cc",
+  "source_commit": "798dbd8abf4eb674a5f4a49c0ac283882dadc7ae",
+  "tier": "real_data",
+  "notes": "PROC SGPLOT VLINE mean-response interaction plot from the %analyze macro in 47.sas (vline Size / response=&var stat=mean group=Feed markers), shown for ER. The xldata XLSX libname is replaced by a 12-row sample of the same shape."
+}

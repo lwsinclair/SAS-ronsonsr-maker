@@ -1,0 +1,30 @@
+                                             Regression (Dummy Coding): ER                                              
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: ER                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3         1.84909      0.61636     45.57    <.0001
+Error                   8         0.10820      0.01353                    
+Corrected Total        11         1.95729                                 
+
+Root MSE           0.11630    R-Square            0.9447
+Dependent Mean       3.64917    Adj R-Sq            0.9240
+Coeff Var          3.18695
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   1.62185         0.01492    108.70    <.0001
+size_2mm          1   1.03370         0.02359     43.82    <.0001
+size_3mm          1   0.58815         0.02359     24.93    <.0001
+feed_17           1   0.94815         0.02359     40.19    <.0001
+feed_22           1   0.67370         0.02359     28.56    <.0001
+i2_17             1   0.59296         0.03730     15.90    <.0001
+i2_22             1   0.44074         0.03730     11.82    <.0001
+i3_17             1   0.35519         0.03730      9.52    <.0001
+i3_22             1   0.23296         0.03730      6.25    0.0002
+

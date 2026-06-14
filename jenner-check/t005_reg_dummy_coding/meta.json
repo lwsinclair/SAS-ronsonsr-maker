@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_reg_dummy_coding",
+  "source_file": "47.sas",
+  "source_blob_sha": "6f1d50360017bcb20858a43bc93247d37a8d14cc",
+  "source_commit": "798dbd8abf4eb674a5f4a49c0ac283882dadc7ae",
+  "tier": "real_data",
+  "notes": "PROC REG with the dummy-coded design (Size_2mm/Size_3mm, Feed_17/Feed_22 and their interactions) from the %reg macro in 47.sas, shown for ER. The extrusion_reg DATA step that builds the dummy variables is verbatim from 47.sas; the xldata XLSX libname is replaced by a 12-row sample of the same shape."
+}

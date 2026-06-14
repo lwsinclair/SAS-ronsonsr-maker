@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-14T12:40:19Z",
+  "_captured_run_id": "r_019ec6226d5573f18b43482f2664d3a2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote extrusion (12 rows, 16 columns).",
+    "NOTE: PROC CORR data=extrusion",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
